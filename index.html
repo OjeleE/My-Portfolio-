@@ -570,9 +570,8 @@ footer{background:#d4866a;color:#3a1c0c;padding:0 0 110px}
       <div class="socials">
         <h3>Find me elsewhere</h3>
         <a class="social-link" href="https://x.com/stylusandsword?s=21" target="_blank" rel="noopener"><span class="ic">𝕏</span><span><b>X / Twitter</b><small>@stylusandsword</small></span></a>
-        <a class="social-link" href="https://www.tiktok.com/@snoottie" target="_blank" rel="noopener"><span class="ic">♪</span><span><b>TikTok</b><small>@snoottie</small></span></a>
         <a class="social-link" href="https://www.linkedin.com/in/ojele" target="_blank" rel="noopener"><span class="ic">in</span><span><b>LinkedIn</b><small>Emmanuel Ojele</small></span></a>
-        <p class="dm-note"><span class="hand">prefer a DM?</span><br />Fill in the form and I'll get your inquiry ready to copy — then drop it into my messages on X, TikTok or LinkedIn and we'll take it from there.</p>
+        <p class="dm-note"><span class="hand">prefer a DM?</span><br />Fill in the form and I'll get your inquiry ready to copy — then drop it into my messages on X or LinkedIn and we'll take it from there.</p>
       </div>
     </div>
   </div>
@@ -1060,10 +1059,10 @@ document.getElementById('inquiry').addEventListener('submit', function(e){
     return;
   }
   var text = summary();
-  formStatusEl.textContent = 'Thanks, ' + name.split(' ')[0] + '! Your inquiry is ready below — copy it and drop it into my DMs on X, TikTok or LinkedIn, and I\'ll get back to you.\n\n' + text;
+  formStatusEl.textContent = 'Thanks, ' + name.split(' ')[0] + '! Your inquiry is ready below — copy it and drop it into my DMs on X or LinkedIn, and I\'ll get back to you.\n\n' + text;
   if(navigator.clipboard && navigator.clipboard.writeText){
     navigator.clipboard.writeText(text).then(function(){
-      formStatusEl.textContent = 'Thanks, ' + name.split(' ')[0] + '! Your inquiry is copied and ready — paste it into my DMs on X, TikTok or LinkedIn, and I\'ll get back to you.\n\n' + text;
+      formStatusEl.textContent = 'Thanks, ' + name.split(' ')[0] + '! Your inquiry is copied and ready — paste it into my DMs on X or LinkedIn, and I\'ll get back to you.\n\n' + text;
     }).catch(function(){});
   }
 });
